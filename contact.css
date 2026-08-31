@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Saira", sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b4513;
+  padding: 1rem 3rem;
+}
+
+.logo h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 2rem;
+  text-decoration: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.contact {
+  padding: 4rem 2rem;
+  background-color: #fff8f0;
+  text-align: center;
+}
+
+.contact h1{
+  font-size: 2.5rem;
+  color: #d62828;
+  margin-bottom: 1rem;
+}
+
+.contact p{
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form form{
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  border-color: #d62828;
+}
+
+.contact-form button{
+  background-color: hsl(345, 70%, 30%);
+  columns: #fff;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover{
+  background-color: #d62828;
+}
+
+/* Contact Info */
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.contact-info h2{
+  color: #d62828;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info p{
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+footer {
+  background-color: #4a3f35;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media(max-width: 768px){
+  .contact-container{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info{
+    width: 100%;
+    text-align: center;
+  }
+
+  .contact-form{
+    width: 100%;
+  }
+
+  .contact h1{
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Saira", sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b4513;
+  padding: 1rem 3rem;
+}
+
+.logo h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.about {
+  padding: 4rem 2rem;
+   /* background-color: #fff8f0;  */
+  background-color: #d3d3d3;
+}
+
+.about h1 {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: bold;
+  /* color: #d62828; */
+  color:#8b4513;
+  margin-bottom: 3rem;
+}
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  /* color: #d62828; */
+  color: #9b2c3d;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.about-text p{
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom:1.5rem;
+}
+
+/* Reasons To Choose Us */
+.why-us {
+  padding: 4rem 2rem;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.why-us h2 {
+  font-size: 2.3rem;
+  /* color: #d62828; */
+  color: #9b2c3d;
+  margin-bottom: 2rem;
+}
+
+.why-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 260px;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-8px);
+  cursor: pointer;
+}
+
+.box p{
+  color: #555;
+  line-height: 1.6;
+}
+
+footer {
+  background-color: #4a3f35;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media(max-width:768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text{
+    padding-top: 1rem;
+  }
+
+  .why-container{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box{
+    width: 100%;
+    min-width: 350px;
+  }
+}
